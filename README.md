@@ -145,12 +145,12 @@ def visualize_denoising(model, loader, num_images=10):
 
 ### Training loss
 
-<img width="417" height="162" alt="image" src="https://github.com/user-attachments/assets/7aa955ee-00da-4e48-a501-bff15da206fa" />
+<img width="740" height="207" alt="image" src="https://github.com/user-attachments/assets/6dff1703-9cf8-40a1-a5b4-7d1d5d37d325" />
 
 
 ## Original vs Noisy Vs Reconstructed Image
 
-<img width="1737" height="693" alt="image" src="https://github.com/user-attachments/assets/ac1642ee-13f8-4799-895b-87f40ea291a8" />
+<img width="1523" height="563" alt="image" src="https://github.com/user-attachments/assets/130009a1-19c3-42bb-9a7d-7e66a737e0e4" />
 
 
 ## RESULT
